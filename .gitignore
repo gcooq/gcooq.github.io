@@ -1,3 +1,5 @@
 # 书稿工作目录，不上线
 book-outline/
 .workbuddy/
+.idea/
+.DS_Store
