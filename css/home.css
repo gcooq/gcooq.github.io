@@ -133,3 +133,8 @@ h3{font-weight:600}
 
 .award-news{display:flex;align-items:baseline;gap:7px}
 .award-news .icon{align-self:flex-start;margin-top:.28em;color:#08716e}
+#publications .paper > div, #publications .pub-list li {
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
+}
